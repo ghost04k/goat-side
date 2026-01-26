@@ -60,7 +60,7 @@ export default function Home() {
             {/* Badge */}
             <div className="inline-block mb-6">
               <span className="px-5 py-2 text-sm font-semibold tracking-wider uppercase bg-white/10 backdrop-blur-md border border-white/20 rounded-full">
-                Defile Defi Style 2025
+                Defile Defi'Style 2026
               </span>
             </div>
 
@@ -122,7 +122,7 @@ export default function Home() {
 
             <div className="text-slate-300 space-y-4 text-lg leading-relaxed max-w-2xl mx-auto mb-10">
               <p>
-                J ai eu le plaisir de couvrir le defile <strong className="text-white">Defi Style</strong>, 
+                Nous avons eu le plaisir de couvrir le defile <strong className="text-white">Defi'Style</strong>, 
                 un evenement mode ou creativite et elegance etaient au rendez-vous.
               </p>
               <p>
@@ -301,7 +301,7 @@ export default function Home() {
         {/* FOOTER */}
         <footer className="py-8 px-6 border-t border-slate-800">
           <p className="text-center text-slate-500 text-sm">
-            2025 GOAT SIDE - Tous droits reserves
+            2026 GOAT SIDE - Tous droits reserves
           </p>
         </footer>
       </main>
