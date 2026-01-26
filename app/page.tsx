@@ -91,13 +91,13 @@ export default function Home() {
                 Acceder aux photos du defile
               </a>
               <a
-                href={whatsappLink}
+                href={instagramLink}
                 target="_blank"
                 rel="noreferrer"
                 className="px-8 py-4 bg-transparent border-2 border-white/40 text-white font-semibold rounded-2xl hover:bg-white/10 hover:border-white/60 transition-all flex items-center justify-center gap-2"
               >
-                <Phone className="w-5 h-5" />
-                Me contacter
+                <Instagram className="w-5 h-5" />
+                Voir nos realisations
               </a>
             </div>
           </div>
@@ -282,12 +282,12 @@ export default function Home() {
                 @goat_sidesoff
               </a>
               <a
-                href={whatsappLink}
+                href={instagramLink}
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center justify-center gap-3 px-6 py-4 rounded-2xl bg-green-600 text-white font-semibold hover:scale-105 transition-transform"
               >
-                <Phone className="w-5 h-5" />
+                <Instagram className="w-5 h-5" />
                 +33 6 24 63 72 37
               </a>
             </div>
